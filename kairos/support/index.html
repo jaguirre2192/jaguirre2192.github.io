@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Help with Kairos: Health Signals. Health access, missing scores, on-device summaries, solar timing, reminders, local data and support requests.">
+  <meta name="theme-color" content="#f4efe7">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Support · Kairos: Health Signals">
+  <meta property="og:description" content="Common questions and a safe way to report a Kairos app issue.">
+  <meta property="og:url" content="https://jaguirre2192.github.io/kairos/support/">
+  <title>Support · Kairos: Health Signals</title>
+  <link rel="canonical" href="https://jaguirre2192.github.io/kairos/support/">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <header class="site-header">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">K</span><span>Kairos</span></a>
+      <nav class="site-nav" aria-label="Kairos"><a href="../">Overview</a><a href="./" aria-current="page">Support</a><a href="../privacy/">Privacy</a></nav>
+    </header>
+
+    <main id="main" class="document">
+      <h1>Help with Kairos</h1>
+      <p class="updated">Last updated November 11, 2026</p>
+
+      <div class="callout">
+        <strong>Report a bug or ask a question</strong>
+        <p>Use the public Kairos support tracker on GitHub. Do not include health measurements, symptoms, private notes, names, location history, exports or screenshots containing personal information.</p>
+        <p><a class="button" href="https://github.com/jaguirre2192/jaguirre2192.github.io/issues/new?title=Kairos%20support%3A%20">Open a public support request</a></p>
+        <p>You need a GitHub account to post. A request and your GitHub account name will be public.</p>
+      </div>
+
+      <h2>Common questions</h2>
+
+      <h3>Does Kairos require an account?</h3>
+      <p>No Kairos account is required. Health analysis runs locally. Some display and setup preferences, your optional name and your selected profile photo can sync through your own iCloud account. Health profile fields, health logs, travel history and analysis stay on the device. See the <a href="../privacy/">privacy policy</a> for details.</p>
+
+      <h3>Why are a score or some measurements missing?</h3>
+      <p>Check that the underlying measurements appear in Apple Health and that Kairos has permission to read the relevant categories. In the Health app, open your profile, choose Apps under Privacy, then select Kairos to review its access. <a href="https://support.apple.com/en-us/108779">Apple’s Health data guide</a> explains the controls.</p>
+      <p>Allow your recording device or health app to finish syncing, then open Kairos Settings &gt; Data sources and choose Refresh. Some measures need several days or nights of usable data. A phone alone cannot supply every measurement available from an Apple Watch or another compatible source. Missing permission and missing measurements can both leave an estimate unavailable.</p>
+
+      <h3>Why do the numbers differ from another app?</h3>
+      <p>Apps can select different time windows, data sources, baselines and formulas. Kairos’s Sleep, Reset and Spend scores are its own estimates. Open Settings &gt; About &gt; Methods &amp; citations to read the calculation and its basis. Sparse or changing data can change an estimate.</p>
+
+      <h3>Why is an on-device summary unavailable?</h3>
+      <p>Apple’s on-device model must be available on your device. Kairos uses rule-based summaries when the model is unavailable or a request fails. A missing model does not require a Kairos account or an external AI subscription.</p>
+
+      <h3>Do I need to share my location?</h3>
+      <p>No. Kairos can use a seasonal solar estimate for your time zone. Optional, occasional location fixes make sunrise and sunset calculations more specific to where you are. Kairos does not continuously track you or use background location tracking. To change permission, open Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Kairos. <a href="https://support.apple.com/en-us/102647">Apple’s guide</a> explains location settings.</p>
+
+      <h3>Why did a reminder not arrive?</h3>
+      <p>Check the bedtime or caffeine reminder setting in Kairos and the notification permission for Kairos in the device’s Settings app. Focus or notification-summary settings may affect when alerts appear. Reminder timing also depends on the bedtime estimate and caffeine information available to the app.</p>
+
+      <h3>How do I remove my information?</h3>
+      <p>Use the delete controls in Log for individual caffeine, context and completed-travel entries. Ending an active trip archives it; delete the completed entry to remove that history. Settings &gt; Manage data &gt; Clear caffeine log removes the caffeine entries stored by Kairos. You can remove your profile photo and edit or clear optional profile fields in Settings.</p>
+      <p>“Reset onboarding” keeps your other data. Deleting the app, rather than offloading it, removes app-local storage; it does not delete the original records in Apple Health. Preferences already stored in iCloud may return after reinstalling. The <a href="../privacy/#main">privacy policy</a> explains retention and permission choices.</p>
+
+      <h3>Will my logs move to a new device?</h3>
+      <p>Manually entered health logs and travel records are local and excluded from device backups. They do not sync to another device through Kairos. Display/profile preferences may sync through iCloud, and Apple Health manages its own data separately. Do not delete the app as a troubleshooting step if you want to retain local entries.</p>
+
+      <h3>Can Kairos diagnose a health condition?</h3>
+      <p>No. Kairos is a general wellness tool, not a medical device. Its scores and summaries are estimates and associations, not diagnoses or treatment advice. For questions about your health or symptoms, contact a qualified healthcare professional; the public app-support tracker is not a medical service.</p>
+
+      <h2>What to include in a support request</h2>
+      <ul>
+        <li>Your device model and operating-system version.</li>
+        <li>Kairos’s version and build number, shown in Settings &gt; About.</li>
+        <li>The screen or control involved and steps to reproduce the issue using no personal data.</li>
+        <li>What you expected and what happened instead.</li>
+      </ul>
+      <p>Check any screenshot carefully before posting. If the problem cannot be explained without sensitive details, say that without sharing them and wait for guidance. For a privacy question, use the same tracker with a general description.</p>
+    </main>
+
+    <footer><span>© 2026 Jorge Aguirre</span><span><a href="../">Overview</a> · <a href="../privacy/">Privacy</a></span></footer>
+  </div>
+</body>
+</html>
