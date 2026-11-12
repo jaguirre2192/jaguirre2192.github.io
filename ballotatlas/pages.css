@@ -1,0 +1,14 @@
+:root{color-scheme:dark;--bg:#0b0c10;--ink:#f2efe8;--ink2:#bdb9b0;--ink3:#8a877f;--rule:rgba(242,239,232,.1);--accent:#d8b46a}
+@font-face{font-family:'Newsreader';src:url('assets/newsreader.ttf') format('truetype');font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration-color:var(--accent);text-underline-offset:3px}a:hover{color:#fff}
+::selection{background:rgba(216,180,106,.32)}:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;background:var(--ink);color:var(--bg);padding:6px 12px;border-radius:8px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:760px;margin:0 auto;padding:22px 24px;border-bottom:1px solid var(--rule)}
+.brand{font-family:'Newsreader',Georgia,serif;font-size:22px;text-decoration:none}
+nav{display:flex;gap:6px}nav a{color:var(--ink3);text-decoration:none;font-size:14px;padding:6px 10px;border-radius:999px}nav a[aria-current]{color:var(--ink);background:#181a22}
+.doc{max-width:760px;margin:0 auto;padding:48px 24px 24px}
+h1{font-family:'Newsreader',Georgia,serif;font-weight:350;font-size:clamp(2.2rem,6vw,3.2rem);line-height:1.05;letter-spacing:-.02em;margin:0 0 20px}
+h2{font-family:'Newsreader',Georgia,serif;font-weight:450;font-size:1.45rem;letter-spacing:-.01em;margin:40px 0 8px}
+p,li{color:var(--ink2);max-width:68ch}ul{padding-left:1.1em}.updated{color:var(--ink3);font-size:14px}
+.foot{max-width:760px;margin:40px auto 0;padding:24px;border-top:1px solid var(--rule);color:var(--ink3);font-size:13px}
