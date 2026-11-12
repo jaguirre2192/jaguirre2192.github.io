@@ -23,7 +23,7 @@
 
     <main id="main" class="document">
       <h1>Help with Kairos</h1>
-      <p class="updated">Last updated November 11, 2026</p>
+      <p class="updated">Last updated November 12, 2026</p>
 
       <div class="callout">
         <strong>Report a bug or ask a question</strong>
@@ -35,7 +35,7 @@
       <h2>Common questions</h2>
 
       <h3>Does Kairos require an account?</h3>
-      <p>No Kairos account is required. Health analysis runs locally. Some display and setup preferences, your optional name and your selected profile photo can sync through your own iCloud account. Health profile fields, health logs, travel history and analysis stay on the device. See the <a href="../privacy/">privacy policy</a> for details.</p>
+      <p>No Kairos account is required. Health analysis runs locally. Some display and setup preferences, your optional name and your selected profile photo can sync through your own iCloud account. Kairos does not automatically sync health profile fields, health logs, travel history or analysis to another device. You can choose to export and share a copy. See the <a href="../privacy/">privacy policy</a> for details.</p>
 
       <h3>Why are a score or some measurements missing?</h3>
       <p>Check that the underlying measurements appear in Apple Health and that Kairos has permission to read the relevant categories. In the Health app, open your profile, choose Apps under Privacy, then select Kairos to review its access. <a href="https://support.apple.com/en-us/108779">Apple’s Health data guide</a> explains the controls.</p>
@@ -53,9 +53,14 @@
       <h3>Why did a reminder not arrive?</h3>
       <p>Check the bedtime or caffeine reminder setting in Kairos and the notification permission for Kairos in the device’s Settings app. Focus or notification-summary settings may affect when alerts appear. Reminder timing also depends on the bedtime estimate and caffeine information available to the app.</p>
 
+      <h3>How do I export my data?</h3>
+      <p>Open Settings &gt; Manage data &gt; Export your data. Kairos creates a ZIP archive with health metrics, calculated results and log entries in JSON and CSV files, then opens Apple’s share sheet. You choose where to save or send it; that destination may use iCloud or another cloud service. Kairos does not automatically upload the archive.</p>
+      <p>Copies you save or share are separate from Kairos’s local storage. Kairos’s deletion controls and removing the app do not remove those copies. Manage them where you saved or sent them.</p>
+
       <h3>How do I remove my information?</h3>
-      <p>Use the delete controls in Log for individual caffeine, context and completed-travel entries. Ending an active trip archives it; delete the completed entry to remove that history. Settings &gt; Manage data &gt; Clear caffeine log removes the caffeine entries stored by Kairos. You can remove your profile photo and edit or clear optional profile fields in Settings.</p>
-      <p>“Reset onboarding” keeps your other data. Deleting the app, rather than offloading it, removes app-local storage; it does not delete the original records in Apple Health. Preferences already stored in iCloud may return after reinstalling. The <a href="../privacy/#main">privacy policy</a> explains retention and permission choices.</p>
+      <p>Use the delete controls in Log for individual caffeine, context and completed-travel entries. Ending an active trip archives it; delete the completed entry to remove that history. Settings &gt; Manage data offers “Clear caffeine log,” “Clear context tags” and “Clear travel history.” Clearing travel history keeps a trip in progress. You can remove your profile photo and edit or clear optional profile fields in Settings.</p>
+      <p>In Manage data, choose “Delete everything Kairos has stored” to clear Kairos’s logs, cached Health data, scores, summaries and settings, including the display and setup preferences, optional name and photo held in iCloud key-value storage. This returns Kairos to the introduction. Your original Apple Health records are not deleted; if Health access remains enabled, Kairos can read them again after you finish the introduction.</p>
+      <p>“Replay the introduction” keeps your other data. Deleting the app, rather than offloading it, removes app-local storage. If you have not used “Delete everything Kairos has stored,” preferences already stored in iCloud may return after reinstalling. The <a href="../privacy/#main">privacy policy</a> explains retention and permission choices.</p>
 
       <h3>Will my logs move to a new device?</h3>
       <p>Manually entered health logs and travel records are local and excluded from device backups. They do not sync to another device through Kairos. Display/profile preferences may sync through iCloud, and Apple Health manages its own data separately. Do not delete the app as a troubleshooting step if you want to retain local entries.</p>

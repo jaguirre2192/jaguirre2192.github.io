@@ -23,7 +23,7 @@
 
     <main id="main" class="document">
       <h1>Privacy policy</h1>
-      <p class="updated">Effective November 11, 2026</p>
+      <p class="updated">Effective November 12, 2026</p>
       <p>This policy covers Kairos: Health Signals, displayed on your device as Kairos, developed by Jorge Aguirre. Kairos is a general wellness app for exploring sleep, recovery, activity and patterns in your own data.</p>
 
       <h2>Apple Health access</h2>
@@ -41,12 +41,16 @@
       <p>Kairos stores the sleep target, biological profile and body mass you enter; caffeine doses; context entries and notes, which may include illness, stress or alcohol; and travel information. You may also choose a display name and profile photo. The app imports and resizes only the photo you select using Apple’s photo picker.</p>
 
       <h2>Local processing and storage</h2>
-      <p>Health analysis runs on your device. Health-bearing profile fields, caffeine and context logs, travel records, health-data caches and generated insight archives are stored locally using Apple’s file-protection features and are excluded from device backups. Kairos does not sync these health records through iCloud or send them to the developer.</p>
-      <p>When available, Apple’s on-device Foundation Models generate summaries from the app’s health information and calculated results. Kairos does not send these prompts to an external AI service. Rule-based summaries are used when the model is unavailable or a model request cannot complete.</p>
+      <p>Health analysis runs on your device. Health-bearing profile fields, caffeine and context logs, travel records, health-data caches and generated insight archives are stored locally using Apple’s file-protection features and are excluded from device backups. Kairos does not automatically sync these health records through iCloud or send them to the developer. You can choose to export and share a copy as described below.</p>
+      <p>When available, Apple’s on-device Foundation Models generate summaries from the app’s health information and calculated results. Kairos does not send these prompts to an external AI service. Rule-based summaries are used when you choose “Measured statements only,” when the model is unavailable or when its response cannot be used.</p>
       <p>Because these local records are excluded from backups, manually entered health information may be lost if the app is deleted or the device is lost or replaced. Apple Health manages its own storage and synchronization separately.</p>
 
       <h2>Preferences that can sync through iCloud</h2>
       <p>Display and app-setup preferences, reminder settings, your optional display name and your selected profile photo can sync through Apple’s iCloud key-value storage when iCloud is available on your device. This uses your own iCloud account; the developer does not receive the synced values. Kairos does not require a Kairos account, and iCloud is not required for local health analysis.</p>
+
+      <h2>Exporting and sharing a copy</h2>
+      <p>Settings &gt; Manage data &gt; Export your data creates a ZIP archive on your device with health metrics, calculated results and log entries in JSON and CSV files, then opens Apple’s share sheet. Kairos does not automatically upload the archive. If you choose a destination, that app or service receives or stores a copy. Your chosen destination may use iCloud or other cloud storage.</p>
+      <p>Copies you save or share are separate from Kairos’s local storage. Deleting information in Kairos or removing the app does not remove those copies. Manage them where you saved or sent them.</p>
 
       <h2>Optional location</h2>
       <p>If you allow location access, Kairos obtains occasional, one-shot location fixes to calculate sunrise, sunset and solar timing. It caches coordinates on the device and does not mirror them through iCloud key-value storage. It does not continuously track your location or request background location tracking.</p>
@@ -59,21 +63,23 @@
       <p>Kairos has no developer-operated account or backend and does not include advertising, cross-app tracking or third-party analytics SDKs. The app does not sell your health information or send it to the developer for advertising, analytics or AI training.</p>
 
       <h2>Retention and deletion</h2>
-      <p>As the app runs, it limits caffeine entries to the most recent eight days, context entries to the most recent 180 days and up to 500 entries, and completed travel history to the most recent 180 days and up to 50 entries. Profile settings and analysis caches remain until you change them, the app replaces or prunes them, or you delete the app.</p>
+      <p>As the app runs, it limits caffeine entries to the most recent eight days, context entries to the most recent 180 days and up to 500 entries, and completed travel history to the most recent 180 days and up to 50 entries. Profile settings and analysis caches remain until you change or clear them, the app replaces or prunes them, or you delete the app.</p>
       <ul>
         <li>Use the Log’s delete controls to remove individual caffeine, context or completed-travel entries. Ending an active trip moves it into travel history; you can then delete that history entry.</li>
-        <li>Use Settings &gt; Manage data &gt; Clear caffeine log to remove the caffeine entries stored by Kairos.</li>
+        <li>Settings &gt; Manage data offers “Clear caffeine log,” “Clear context tags” and “Clear travel history.” Clearing travel history keeps a trip in progress.</li>
+        <li>Use “Delete everything Kairos has stored” in Manage data to clear Kairos’s logs, cached Health data, scores, summaries and settings. This also clears the display and setup preferences, optional name and photo held in iCloud key-value storage and returns Kairos to the introduction.</li>
         <li>In Settings, remove your profile photo or edit or clear the optional profile fields.</li>
-        <li>“Reset onboarding” restarts the welcome flow and keeps your other information.</li>
-        <li>Deleting Kairos, rather than offloading it, removes its app-local storage. Preferences held in iCloud can remain and may return after reinstalling. Remove an optional name or photo in Kairos before deleting the app if you want that change to sync.</li>
+        <li>“Replay the introduction” shows the welcome flow again and keeps your other information.</li>
+        <li>Deleting Kairos, rather than offloading it, removes its app-local storage. If you have not used “Delete everything Kairos has stored,” preferences held in iCloud can remain and may return after reinstalling. Remove an optional name or photo in Kairos before deleting the app if you want that change to sync.</li>
       </ul>
-      <p>Changing Health or location permissions stops future access allowed by those permissions; it does not by itself erase information already stored by Kairos or Apple Health. Removing Kairos does not delete your original Apple Health records. There is no developer-held Kairos account or health-data record to delete.</p>
+      <p>Changing Health or location permissions stops future access allowed by those permissions; it does not by itself erase information already stored by Kairos or Apple Health. Kairos’s deletion controls and removing the app do not delete your original Apple Health records. If Health access remains enabled, Kairos can read those records again after you finish the introduction. There is no developer-held Kairos account or health-data record to delete.</p>
 
       <h2>Website and support requests</h2>
       <p>This website is hosted on GitHub Pages, and support requests use a public GitHub issue tracker. When you visit these pages or use the tracker, GitHub processes service requests and information you submit under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. These pages contain no added analytics scripts or forms.</p>
       <p>A support request is public and may show your GitHub account and anything you post. The developer can read and use your request to respond and troubleshoot. Do not post health measurements, symptoms, private notes, names, location history, exports or screenshots containing personal information.</p>
 
       <h2>Security and your choices</h2>
+      <p>You can enable an optional privacy lock in Kairos Settings. Face ID, Touch ID or your device passcode is checked by Apple’s authentication system. Kairos receives the authentication result, not your biometric templates or device passcode.</p>
       <p>Kairos uses the device’s storage and permission protections. Protect your device with a passcode and keep its software current. No security measure eliminates every risk. You control access to Apple Health, location, selected photos and notifications through the app and Apple’s permission settings.</p>
 
       <h2>Changes and contact</h2>
